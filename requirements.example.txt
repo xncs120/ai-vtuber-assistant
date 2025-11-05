@@ -1,0 +1,2 @@
+pip install uvicorn agno fastapi sqlalchemy ddgs discord google-genai edge-tts rvc-python
+pip install fairseq-fixed # then run python -c "import fairseq; print(fairseq.__version__)"
